@@ -597,9 +597,9 @@
       }
     ],
     "feedTime": {
-      "utcTime": "12/10/26 4:22:17 AM",
-      "istTime": "12/10/26 9:52:17 AM",
-      "cestTime": "12/10/26 5:22:17 AM"
+      "utcTime": "12/10/26 8:32:46 PM",
+      "istTime": "12/11/26 2:02:46 AM",
+      "cestTime": "12/10/26 9:32:46 PM"
     }
   },
   "meta": {
@@ -607,9 +607,9 @@
     "retVal": 1,
     "success": true,
     "timestamp": {
-      "utcTime": "12/10/26 4:22:17 AM",
-      "istTime": "12/10/26 9:52:17 AM",
-      "cestTime": "12/10/26 5:22:17 AM"
+      "utcTime": "12/10/26 8:32:46 PM",
+      "istTime": "12/11/26 2:02:46 AM",
+      "cestTime": "12/10/26 9:32:46 PM"
     }
   }
 }
