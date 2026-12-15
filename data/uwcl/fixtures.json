@@ -14,9 +14,9 @@
       "match_ids": [
         "2050547",
         "2050551",
-        "2050549",
         "2050548",
         "2050550",
+        "2050549",
         "2050554",
         "2050555",
         "2050552",
@@ -33,15 +33,15 @@
       "fantasy_gameday_locked": true,
       "subs_allowed": 2,
       "match_ids": [
-        "2050533",
         "2050532",
+        "2050533",
         "2050530",
         "2050529",
         "2050531",
         "2050534",
         "2050536",
-        "2050535",
-        "2050537"
+        "2050537",
+        "2050535"
       ]
     },
     {
@@ -61,8 +61,8 @@
         "2050540",
         "2050546",
         "2050545",
-        "2050544",
-        "2050543"
+        "2050543",
+        "2050544"
       ]
     },
     {
@@ -78,8 +78,8 @@
         "2050557",
         "2050558",
         "2050556",
-        "2050560",
         "2050559",
+        "2050560",
         "2050564",
         "2050562",
         "2050561",
@@ -96,15 +96,15 @@
       "fantasy_gameday_locked": true,
       "subs_allowed": 2,
       "match_ids": [
-        "2050568",
         "2050566",
+        "2050568",
         "2050567",
         "2050565",
         "2050573",
         "2050572",
-        "2050571",
         "2050570",
-        "2050569"
+        "2050569",
+        "2050571"
       ]
     },
     {
@@ -117,6 +117,7 @@
       "fantasy_gameday_locked": false,
       "subs_allowed": 2,
       "match_ids": [
+        "2050581",
         "2050580",
         "2050579",
         "2050578",
@@ -124,8 +125,20 @@
         "2050576",
         "2050575",
         "2050574",
-        "2050581",
         "2050582"
+      ]
+    },
+    {
+      "matchday": 7,
+      "phase_id": 2,
+      "deadline": "2/3/26 12:00:00 AM",
+      "is_current": false,
+      "is_locked": false,
+      "fantasy_gameday_current": false,
+      "fantasy_gameday_locked": false,
+      "subs_allowed": 2,
+      "match_ids": [
+        "-1"
       ]
     }
   ],
@@ -1856,6 +1869,38 @@
         "stadium": "Stade de Genève",
         "city": "Geneva",
         "country_code": "SUI"
+      }
+    },
+    {
+      "match_id": "-1",
+      "matchday": 7,
+      "fantasy_gameday_id": "13",
+      "kickoff": "02/03/2026 18:45:00",
+      "weekday": "TUE",
+      "lock_time": "02/03/2026 18:45:00",
+      "home": {
+        "id": "0",
+        "name": "TBC",
+        "code": "TBC",
+        "score": "0"
+      },
+      "away": {
+        "id": "0",
+        "name": "TBC",
+        "code": "TBC",
+        "score": "0"
+      },
+      "status": "0",
+      "is_live": false,
+      "feed_live": false,
+      "locked": false,
+      "postponed": false,
+      "lineup_announced": false,
+      "venue": {
+        "stadium_id": "0",
+        "stadium": "STADION MAKSIMIR",
+        "city": "",
+        "country_code": "CRO"
       }
     }
   ]
