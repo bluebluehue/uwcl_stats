@@ -22,7 +22,7 @@
       "price": 4.5,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 3,
+        "transfers_in": 8,
         "transfers_out": 6,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -90,7 +90,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.2,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -139,8 +139,8 @@
       "price": 5.0,
       "selected_pct": 7.0,
       "transfer_activity": {
-        "transfers_in": 18,
-        "transfers_out": 247,
+        "transfers_in": 26,
+        "transfers_out": 268,
         "selected_in_pct": 0.0,
         "selected_out_pct": 1.0
       },
@@ -207,7 +207,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.5,
+        "category5": 0.3,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -257,7 +257,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 10,
+        "transfers_out": 11,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -373,8 +373,8 @@
       "price": 5.5,
       "selected_pct": 13.0,
       "transfer_activity": {
-        "transfers_in": 68,
-        "transfers_out": 109,
+        "transfers_in": 76,
+        "transfers_out": 125,
         "selected_in_pct": 0.0,
         "selected_out_pct": 1.0
       },
@@ -441,7 +441,7 @@
         "category2": 0.0,
         "category3": 1.0,
         "category4": 0.4,
-        "category5": 0.6,
+        "category5": 0.3,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -491,7 +491,7 @@
       "selected_pct": 2.0,
       "transfer_activity": {
         "transfers_in": 4,
-        "transfers_out": 34,
+        "transfers_out": 38,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -607,10 +607,10 @@
       "price": 6.0,
       "selected_pct": 20.0,
       "transfer_activity": {
-        "transfers_in": 127,
-        "transfers_out": 281,
+        "transfers_in": 145,
+        "transfers_out": 306,
         "selected_in_pct": 1.0,
-        "selected_out_pct": 2.0
+        "selected_out_pct": 1.0
       },
       "active": true,
       "status": {
@@ -675,7 +675,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.7,
-        "category5": 0.5,
+        "category5": 0.6,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -725,7 +725,7 @@
       "selected_pct": 3.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 39,
+        "transfers_out": 45,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -842,14 +842,14 @@
       "selected_pct": 5.0,
       "transfer_activity": {
         "transfers_in": 59,
-        "transfers_out": 74,
+        "transfers_out": 121,
         "selected_in_pct": 0.0,
-        "selected_out_pct": 0.0
+        "selected_out_pct": 1.0
       },
       "active": true,
       "status": {
-        "code": "",
-        "label": "",
+        "code": "D",
+        "label": "Doubtful",
         "availability_text": "In contention to start next game"
       },
       "historical_stats": {
@@ -909,7 +909,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.3,
-        "category5": 0.3,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -958,8 +958,8 @@
       "price": 10.7,
       "selected_pct": 46.0,
       "transfer_activity": {
-        "transfers_in": 301,
-        "transfers_out": 356,
+        "transfers_in": 370,
+        "transfers_out": 408,
         "selected_in_pct": 2.0,
         "selected_out_pct": 2.0
       },
@@ -1026,7 +1026,7 @@
         "category2": 0.0,
         "category3": 9.0,
         "category4": 1.7,
-        "category5": 2.3,
+        "category5": 2.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -1076,7 +1076,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 1,
+        "transfers_out": 2,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -1426,8 +1426,8 @@
       "price": 5.0,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 2,
-        "transfers_out": 14,
+        "transfers_in": 3,
+        "transfers_out": 15,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -1494,7 +1494,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.2,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -1543,8 +1543,8 @@
       "price": 6.2,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 1,
-        "transfers_out": 38,
+        "transfers_in": 2,
+        "transfers_out": 44,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -1611,7 +1611,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -1661,7 +1661,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 4,
+        "transfers_out": 5,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -1778,7 +1778,7 @@
       "selected_pct": 2.0,
       "transfer_activity": {
         "transfers_in": 9,
-        "transfers_out": 31,
+        "transfers_out": 39,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -1844,8 +1844,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 0.0,
-        "category4": 0.1,
-        "category5": 0.1,
+        "category4": 0.0,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -1895,7 +1895,7 @@
       "selected_pct": 2.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 56,
+        "transfers_out": 57,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -2128,8 +2128,8 @@
       "price": 3.9,
       "selected_pct": 6.0,
       "transfer_activity": {
-        "transfers_in": 103,
-        "transfers_out": 51,
+        "transfers_in": 117,
+        "transfers_out": 63,
         "selected_in_pct": 1.0,
         "selected_out_pct": 0.0
       },
@@ -2196,7 +2196,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.6,
-        "category5": 0.6,
+        "category5": 0.4,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -2362,7 +2362,7 @@
       "price": 5.4,
       "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 11,
+        "transfers_in": 13,
         "transfers_out": 12,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -2479,8 +2479,8 @@
       "price": 8.0,
       "selected_pct": 5.0,
       "transfer_activity": {
-        "transfers_in": 12,
-        "transfers_out": 138,
+        "transfers_in": 15,
+        "transfers_out": 139,
         "selected_in_pct": 0.0,
         "selected_out_pct": 1.0
       },
@@ -2596,8 +2596,8 @@
       "price": 6.9,
       "selected_pct": 5.0,
       "transfer_activity": {
-        "transfers_in": 51,
-        "transfers_out": 42,
+        "transfers_in": 55,
+        "transfers_out": 48,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -2664,7 +2664,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.3,
-        "category5": 0.3,
+        "category5": 0.2,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -2713,8 +2713,8 @@
       "price": 6.8,
       "selected_pct": 16.0,
       "transfer_activity": {
-        "transfers_in": 209,
-        "transfers_out": 180,
+        "transfers_in": 243,
+        "transfers_out": 217,
         "selected_in_pct": 1.0,
         "selected_out_pct": 1.0
       },
@@ -2780,8 +2780,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 0.0,
-        "category4": 1.2,
-        "category5": 1.5,
+        "category4": 1.1,
+        "category5": 1.2,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -2830,7 +2830,7 @@
       "price": 4.4,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 5,
+        "transfers_in": 8,
         "transfers_out": 8,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -2947,8 +2947,8 @@
       "price": 4.6,
       "selected_pct": 3.0,
       "transfer_activity": {
-        "transfers_in": 19,
-        "transfers_out": 73,
+        "transfers_in": 22,
+        "transfers_out": 82,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -3181,8 +3181,8 @@
       "price": 5.5,
       "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 6,
-        "transfers_out": 31,
+        "transfers_in": 12,
+        "transfers_out": 39,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -3248,8 +3248,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 0.0,
-        "category4": 0.0,
-        "category5": 0.1,
+        "category4": 0.1,
+        "category5": 0.2,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -3298,8 +3298,8 @@
       "price": 7.9,
       "selected_pct": 7.0,
       "transfer_activity": {
-        "transfers_in": 8,
-        "transfers_out": 182,
+        "transfers_in": 10,
+        "transfers_out": 206,
         "selected_in_pct": 0.0,
         "selected_out_pct": 1.0
       },
@@ -3365,7 +3365,7 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 0.0,
-        "category4": 0.0,
+        "category4": 0.1,
         "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
@@ -3416,7 +3416,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 0,
+        "transfers_out": 1,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -3532,8 +3532,8 @@
       "price": 6.9,
       "selected_pct": 9.0,
       "transfer_activity": {
-        "transfers_in": 29,
-        "transfers_out": 155,
+        "transfers_in": 37,
+        "transfers_out": 169,
         "selected_in_pct": 0.0,
         "selected_out_pct": 1.0
       },
@@ -3767,7 +3767,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 5,
-        "transfers_out": 8,
+        "transfers_out": 9,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -4117,8 +4117,8 @@
       "price": 4.5,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 1,
-        "transfers_out": 12,
+        "transfers_in": 2,
+        "transfers_out": 13,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -4185,7 +4185,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -4235,7 +4235,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 3,
+        "transfers_out": 4,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -4352,7 +4352,7 @@
       "selected_pct": 2.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 26,
+        "transfers_out": 31,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -4820,7 +4820,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 8,
+        "transfers_out": 9,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -4937,7 +4937,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 0,
+        "transfers_out": 1,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -5171,7 +5171,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 13,
+        "transfers_out": 15,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -5638,8 +5638,8 @@
       "price": 6.5,
       "selected_pct": 3.0,
       "transfer_activity": {
-        "transfers_in": 6,
-        "transfers_out": 45,
+        "transfers_in": 7,
+        "transfers_out": 49,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -5706,7 +5706,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -5872,7 +5872,7 @@
       "price": 5.4,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 0,
+        "transfers_in": 2,
         "transfers_out": 2,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -5940,7 +5940,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.0,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -6106,7 +6106,7 @@
       "price": 4.2,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 12,
+        "transfers_in": 13,
         "transfers_out": 4,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -6174,7 +6174,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -6340,8 +6340,8 @@
       "price": 6.0,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 2,
-        "transfers_out": 4,
+        "transfers_in": 3,
+        "transfers_out": 7,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -6408,7 +6408,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -6574,7 +6574,7 @@
       "price": 4.9,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 4,
+        "transfers_in": 6,
         "transfers_out": 5,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -6691,8 +6691,8 @@
       "price": 4.3,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 2,
-        "transfers_out": 8,
+        "transfers_in": 3,
+        "transfers_out": 9,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -6759,7 +6759,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.2,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -6809,7 +6809,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 2,
+        "transfers_out": 3,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -7042,8 +7042,8 @@
       "price": 5.7,
       "selected_pct": 18.0,
       "transfer_activity": {
-        "transfers_in": 422,
-        "transfers_out": 76,
+        "transfers_in": 480,
+        "transfers_out": 100,
         "selected_in_pct": 2.0,
         "selected_out_pct": 0.0
       },
@@ -7110,7 +7110,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 2.3,
-        "category5": 2.0,
+        "category5": 1.8,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -7159,8 +7159,8 @@
       "price": 6.0,
       "selected_pct": 6.0,
       "transfer_activity": {
-        "transfers_in": 62,
-        "transfers_out": 64,
+        "transfers_in": 67,
+        "transfers_out": 72,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -7227,7 +7227,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.3,
-        "category5": 0.3,
+        "category5": 0.2,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -7393,8 +7393,8 @@
       "price": 5.0,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 2,
-        "transfers_out": 9,
+        "transfers_in": 4,
+        "transfers_out": 12,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -7461,7 +7461,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.2,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -7628,7 +7628,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 3,
-        "transfers_out": 3,
+        "transfers_out": 4,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -7695,7 +7695,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -7744,8 +7744,8 @@
       "price": 3.9,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 4,
-        "transfers_out": 6,
+        "transfers_in": 5,
+        "transfers_out": 9,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -7812,7 +7812,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.2,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -8212,7 +8212,7 @@
       "price": 4.2,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 1,
+        "transfers_in": 3,
         "transfers_out": 6,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -8280,7 +8280,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.0,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -8446,8 +8446,8 @@
       "price": 10.7,
       "selected_pct": 66.0,
       "transfer_activity": {
-        "transfers_in": 86,
-        "transfers_out": 643,
+        "transfers_in": 101,
+        "transfers_out": 752,
         "selected_in_pct": 0.0,
         "selected_out_pct": 4.0
       },
@@ -8514,7 +8514,7 @@
         "category2": 0.0,
         "category3": 21.0,
         "category4": 0.5,
-        "category5": 0.3,
+        "category5": 0.4,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -8914,8 +8914,8 @@
       "price": 6.0,
       "selected_pct": 47.0,
       "transfer_activity": {
-        "transfers_in": 76,
-        "transfers_out": 279,
+        "transfers_in": 87,
+        "transfers_out": 338,
         "selected_in_pct": 0.0,
         "selected_out_pct": 2.0
       },
@@ -8982,7 +8982,7 @@
         "category2": 0.0,
         "category3": 1.0,
         "category4": 0.4,
-        "category5": 0.3,
+        "category5": 0.4,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -9149,7 +9149,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 2,
+        "transfers_out": 3,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -9265,8 +9265,8 @@
       "price": 10.4,
       "selected_pct": 26.0,
       "transfer_activity": {
-        "transfers_in": 193,
-        "transfers_out": 141,
+        "transfers_in": 199,
+        "transfers_out": 165,
         "selected_in_pct": 1.0,
         "selected_out_pct": 1.0
       },
@@ -9332,8 +9332,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 8.0,
-        "category4": 1.1,
-        "category5": 0.4,
+        "category4": 0.9,
+        "category5": 0.3,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -9383,7 +9383,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 1,
+        "transfers_out": 2,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -9499,8 +9499,8 @@
       "price": 9.8,
       "selected_pct": 50.0,
       "transfer_activity": {
-        "transfers_in": 348,
-        "transfers_out": 736,
+        "transfers_in": 459,
+        "transfers_out": 750,
         "selected_in_pct": 2.0,
         "selected_out_pct": 4.0
       },
@@ -9566,8 +9566,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 10.0,
-        "category4": 1.9,
-        "category5": 2.1,
+        "category4": 2.2,
+        "category5": 3.4,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -9616,8 +9616,8 @@
       "price": 6.4,
       "selected_pct": 4.0,
       "transfer_activity": {
-        "transfers_in": 81,
-        "transfers_out": 76,
+        "transfers_in": 90,
+        "transfers_out": 88,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -9733,9 +9733,9 @@
       "price": 9.3,
       "selected_pct": 41.0,
       "transfer_activity": {
-        "transfers_in": 1033,
-        "transfers_out": 54,
-        "selected_in_pct": 6.0,
+        "transfers_in": 1125,
+        "transfers_out": 69,
+        "selected_in_pct": 5.0,
         "selected_out_pct": 0.0
       },
       "active": true,
@@ -9800,7 +9800,7 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 9.0,
-        "category4": 5.7,
+        "category4": 5.3,
         "category5": 2.9,
         "category6": 0.0,
         "category7": 0.0,
@@ -9850,7 +9850,7 @@
       "price": 4.5,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 0,
+        "transfers_in": 1,
         "transfers_out": 0,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -9967,8 +9967,8 @@
       "price": 7.0,
       "selected_pct": 3.0,
       "transfer_activity": {
-        "transfers_in": 6,
-        "transfers_out": 168,
+        "transfers_in": 7,
+        "transfers_out": 180,
         "selected_in_pct": 0.0,
         "selected_out_pct": 1.0
       },
@@ -10035,7 +10035,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -10084,7 +10084,7 @@
       "price": 6.0,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 4,
+        "transfers_in": 5,
         "transfers_out": 26,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -10152,7 +10152,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -10319,7 +10319,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 1,
+        "transfers_out": 2,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -10435,8 +10435,8 @@
       "price": 6.7,
       "selected_pct": 6.0,
       "transfer_activity": {
-        "transfers_in": 37,
-        "transfers_out": 56,
+        "transfers_in": 42,
+        "transfers_out": 65,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -10503,7 +10503,7 @@
         "category2": 0.0,
         "category3": 1.0,
         "category4": 0.2,
-        "category5": 0.1,
+        "category5": 0.2,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -10553,7 +10553,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 0,
+        "transfers_out": 1,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -10669,8 +10669,8 @@
       "price": 5.0,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 14,
-        "transfers_out": 12,
+        "transfers_in": 18,
+        "transfers_out": 19,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -10786,8 +10786,8 @@
       "price": 7.5,
       "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 6,
-        "transfers_out": 59,
+        "transfers_in": 8,
+        "transfers_out": 66,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -10903,8 +10903,8 @@
       "price": 5.1,
       "selected_pct": 20.0,
       "transfer_activity": {
-        "transfers_in": 301,
-        "transfers_out": 148,
+        "transfers_in": 341,
+        "transfers_out": 187,
         "selected_in_pct": 2.0,
         "selected_out_pct": 1.0
       },
@@ -10970,8 +10970,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 0.0,
-        "category4": 1.7,
-        "category5": 1.5,
+        "category4": 1.6,
+        "category5": 1.3,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -11020,8 +11020,8 @@
       "price": 5.9,
       "selected_pct": 11.0,
       "transfer_activity": {
-        "transfers_in": 60,
-        "transfers_out": 173,
+        "transfers_in": 62,
+        "transfers_out": 203,
         "selected_in_pct": 0.0,
         "selected_out_pct": 1.0
       },
@@ -11088,7 +11088,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.3,
-        "category5": 0.2,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -11372,7 +11372,7 @@
       "selected_pct": 2.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 28,
+        "transfers_out": 32,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -11606,7 +11606,7 @@
       "selected_pct": 2.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 12,
+        "transfers_out": 13,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -11723,9 +11723,9 @@
       "selected_pct": 5.0,
       "transfer_activity": {
         "transfers_in": 8,
-        "transfers_out": 85,
+        "transfers_out": 108,
         "selected_in_pct": 0.0,
-        "selected_out_pct": 0.0
+        "selected_out_pct": 1.0
       },
       "active": true,
       "status": {
@@ -11790,7 +11790,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -11839,8 +11839,8 @@
       "price": 5.3,
       "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 5,
-        "transfers_out": 105,
+        "transfers_in": 7,
+        "transfers_out": 117,
         "selected_in_pct": 0.0,
         "selected_out_pct": 1.0
       },
@@ -11956,7 +11956,7 @@
       "price": 4.9,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 1,
+        "transfers_in": 4,
         "transfers_out": 2,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -12074,7 +12074,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 11,
+        "transfers_out": 13,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -12190,8 +12190,8 @@
       "price": 5.2,
       "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 41,
-        "transfers_out": 40,
+        "transfers_in": 43,
+        "transfers_out": 49,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -12258,7 +12258,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.2,
-        "category5": 0.2,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -12307,8 +12307,8 @@
       "price": 7.6,
       "selected_pct": 22.0,
       "transfer_activity": {
-        "transfers_in": 259,
-        "transfers_out": 545,
+        "transfers_in": 295,
+        "transfers_out": 615,
         "selected_in_pct": 1.0,
         "selected_out_pct": 3.0
       },
@@ -12375,7 +12375,7 @@
         "category2": 0.0,
         "category3": 1.0,
         "category4": 1.4,
-        "category5": 1.3,
+        "category5": 1.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -12425,7 +12425,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 3,
-        "transfers_out": 10,
+        "transfers_out": 11,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -12541,8 +12541,8 @@
       "price": 5.5,
       "selected_pct": 21.0,
       "transfer_activity": {
-        "transfers_in": 203,
-        "transfers_out": 168,
+        "transfers_in": 233,
+        "transfers_out": 205,
         "selected_in_pct": 1.0,
         "selected_out_pct": 1.0
       },
@@ -12609,7 +12609,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 1.1,
-        "category5": 1.3,
+        "category5": 0.9,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -12776,7 +12776,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 3,
+        "transfers_out": 5,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -12892,7 +12892,7 @@
       "price": 4.2,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 22,
+        "transfers_in": 28,
         "transfers_out": 7,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -12960,7 +12960,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.1,
+        "category5": 0.2,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -13127,14 +13127,14 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 3,
-        "transfers_out": 3,
+        "transfers_out": 6,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
       "active": true,
       "status": {
-        "code": "",
-        "label": "",
+        "code": "D",
+        "label": "Doubtful",
         "availability_text": "In contention to start next game"
       },
       "historical_stats": {
@@ -13243,8 +13243,8 @@
       "price": 5.7,
       "selected_pct": 5.0,
       "transfer_activity": {
-        "transfers_in": 17,
-        "transfers_out": 84,
+        "transfers_in": 18,
+        "transfers_out": 102,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -13311,7 +13311,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -13361,7 +13361,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 16,
+        "transfers_out": 17,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -13428,7 +13428,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -13477,8 +13477,8 @@
       "price": 8.5,
       "selected_pct": 41.0,
       "transfer_activity": {
-        "transfers_in": 780,
-        "transfers_out": 169,
+        "transfers_in": 864,
+        "transfers_out": 225,
         "selected_in_pct": 4.0,
         "selected_out_pct": 1.0
       },
@@ -13544,8 +13544,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 2.0,
-        "category4": 4.3,
-        "category5": 2.3,
+        "category4": 4.1,
+        "category5": 2.7,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -13828,8 +13828,8 @@
       "price": 6.6,
       "selected_pct": 18.0,
       "transfer_activity": {
-        "transfers_in": 53,
-        "transfers_out": 222,
+        "transfers_in": 60,
+        "transfers_out": 295,
         "selected_in_pct": 0.0,
         "selected_out_pct": 1.0
       },
@@ -14180,7 +14180,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 0,
+        "transfers_out": 1,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -14414,7 +14414,7 @@
       "selected_pct": 3.0,
       "transfer_activity": {
         "transfers_in": 4,
-        "transfers_out": 27,
+        "transfers_out": 29,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -14531,7 +14531,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 9,
+        "transfers_out": 10,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -14648,15 +14648,15 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 16,
+        "transfers_out": 18,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
       "active": true,
       "status": {
-        "code": "",
-        "label": "",
-        "availability_text": "In contention to start next game"
+        "code": "I",
+        "label": "Injured",
+        "availability_text": "Unlikely to start next game"
       },
       "historical_stats": {
         "season": "2026/27",
@@ -14764,16 +14764,16 @@
       "price": 4.0,
       "selected_pct": 4.0,
       "transfer_activity": {
-        "transfers_in": 26,
-        "transfers_out": 28,
+        "transfers_in": 27,
+        "transfers_out": 78,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
       "active": true,
       "status": {
-        "code": "",
-        "label": "",
-        "availability_text": "In contention to start next game"
+        "code": "I",
+        "label": "Injured",
+        "availability_text": "Unlikely to start next game"
       },
       "historical_stats": {
         "season": "2026/27",
@@ -14832,7 +14832,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.2,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -14888,9 +14888,9 @@
       },
       "active": true,
       "status": {
-        "code": "",
-        "label": "",
-        "availability_text": "In contention to start next game"
+        "code": "I",
+        "label": "Injured",
+        "availability_text": "Unlikely to start next game"
       },
       "historical_stats": {
         "season": "2026/27",
@@ -14998,8 +14998,8 @@
       "price": 5.0,
       "selected_pct": 4.0,
       "transfer_activity": {
-        "transfers_in": 13,
-        "transfers_out": 37,
+        "transfers_in": 16,
+        "transfers_out": 40,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -15116,15 +15116,15 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 9,
+        "transfers_out": 10,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
       "active": true,
       "status": {
-        "code": "",
-        "label": "",
-        "availability_text": "In contention to start next game"
+        "code": "I",
+        "label": "Injured",
+        "availability_text": "Unlikely to start next game"
       },
       "historical_stats": {
         "season": "2026/27",
@@ -15232,8 +15232,8 @@
       "price": 4.3,
       "selected_pct": 23.0,
       "transfer_activity": {
-        "transfers_in": 182,
-        "transfers_out": 295,
+        "transfers_in": 217,
+        "transfers_out": 353,
         "selected_in_pct": 1.0,
         "selected_out_pct": 2.0
       },
@@ -15300,7 +15300,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 1.0,
-        "category5": 1.0,
+        "category5": 1.2,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -15349,7 +15349,7 @@
       "price": 4.0,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 1,
+        "transfers_in": 2,
         "transfers_out": 10,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -15417,7 +15417,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.2,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -15466,8 +15466,8 @@
       "price": 6.0,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 42,
-        "transfers_out": 8,
+        "transfers_in": 59,
+        "transfers_out": 9,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -15533,8 +15533,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 0.0,
-        "category4": 0.2,
-        "category5": 0.8,
+        "category4": 0.3,
+        "category5": 0.6,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -15651,7 +15651,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -15700,16 +15700,16 @@
       "price": 5.0,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 0,
-        "transfers_out": 2,
+        "transfers_in": 1,
+        "transfers_out": 3,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
       "active": true,
       "status": {
-        "code": "",
-        "label": "",
-        "availability_text": "In contention to start next game"
+        "code": "I",
+        "label": "Injured",
+        "availability_text": "Unlikely to start next game"
       },
       "historical_stats": {
         "season": "2026/27",
@@ -15935,7 +15935,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 8,
-        "transfers_out": 1,
+        "transfers_out": 2,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -16002,7 +16002,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -16119,7 +16119,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -16175,9 +16175,9 @@
       },
       "active": true,
       "status": {
-        "code": "",
-        "label": "",
-        "availability_text": "In contention to start next game"
+        "code": "I",
+        "label": "Injured",
+        "availability_text": "Unlikely to start next game"
       },
       "historical_stats": {
         "season": "2026/27",
@@ -16403,15 +16403,15 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 8,
+        "transfers_out": 9,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
       "active": true,
       "status": {
-        "code": "",
-        "label": "",
-        "availability_text": "In contention to start next game"
+        "code": "I",
+        "label": "Injured",
+        "availability_text": "Unlikely to start next game"
       },
       "historical_stats": {
         "season": "2026/27",
@@ -16870,8 +16870,8 @@
       "price": 4.0,
       "selected_pct": 11.0,
       "transfer_activity": {
-        "transfers_in": 33,
-        "transfers_out": 128,
+        "transfers_in": 42,
+        "transfers_out": 157,
         "selected_in_pct": 0.0,
         "selected_out_pct": 1.0
       },
@@ -16938,7 +16938,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.2,
-        "category5": 0.6,
+        "category5": 0.4,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -16988,7 +16988,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 15,
+        "transfers_out": 18,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -17105,7 +17105,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 2,
+        "transfers_out": 3,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -17222,7 +17222,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 15,
+        "transfers_out": 16,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -17289,7 +17289,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -17338,8 +17338,8 @@
       "price": 4.5,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 18,
-        "transfers_out": 2,
+        "transfers_in": 23,
+        "transfers_out": 3,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -17406,7 +17406,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.5,
+        "category5": 0.2,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -17455,7 +17455,7 @@
       "price": 5.0,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 7,
+        "transfers_in": 8,
         "transfers_out": 5,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -17523,7 +17523,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -17573,7 +17573,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 0,
+        "transfers_out": 1,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -17690,7 +17690,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 3,
+        "transfers_out": 4,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -17806,8 +17806,8 @@
       "price": 4.7,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 2,
-        "transfers_out": 5,
+        "transfers_in": 3,
+        "transfers_out": 6,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -18041,7 +18041,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 0,
+        "transfers_out": 1,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -18275,7 +18275,7 @@
       "selected_pct": 6.0,
       "transfer_activity": {
         "transfers_in": 11,
-        "transfers_out": 67,
+        "transfers_out": 73,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -18392,7 +18392,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 11,
+        "transfers_out": 14,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -18508,8 +18508,8 @@
       "price": 5.0,
       "selected_pct": 20.0,
       "transfer_activity": {
-        "transfers_in": 484,
-        "transfers_out": 58,
+        "transfers_in": 565,
+        "transfers_out": 77,
         "selected_in_pct": 3.0,
         "selected_out_pct": 0.0
       },
@@ -18576,7 +18576,7 @@
         "category2": 0.0,
         "category3": 1.0,
         "category4": 2.7,
-        "category5": 2.8,
+        "category5": 2.7,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -18625,8 +18625,8 @@
       "price": 5.0,
       "selected_pct": 9.0,
       "transfer_activity": {
-        "transfers_in": 50,
-        "transfers_out": 219,
+        "transfers_in": 56,
+        "transfers_out": 242,
         "selected_in_pct": 0.0,
         "selected_out_pct": 1.0
       },
@@ -18693,7 +18693,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.3,
-        "category5": 0.3,
+        "category5": 0.2,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -18742,8 +18742,8 @@
       "price": 5.5,
       "selected_pct": 6.0,
       "transfer_activity": {
-        "transfers_in": 46,
-        "transfers_out": 51,
+        "transfers_in": 54,
+        "transfers_out": 59,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -18810,7 +18810,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.3,
-        "category5": 0.3,
+        "category5": 0.2,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -18859,8 +18859,8 @@
       "price": 5.6,
       "selected_pct": 26.0,
       "transfer_activity": {
-        "transfers_in": 410,
-        "transfers_out": 155,
+        "transfers_in": 454,
+        "transfers_out": 192,
         "selected_in_pct": 2.0,
         "selected_out_pct": 1.0
       },
@@ -18926,8 +18926,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 1.0,
-        "category4": 2.3,
-        "category5": 1.5,
+        "category4": 2.1,
+        "category5": 1.4,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -18977,7 +18977,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 23,
+        "transfers_out": 24,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -19093,8 +19093,8 @@
       "price": 4.0,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 16,
-        "transfers_out": 6,
+        "transfers_in": 19,
+        "transfers_out": 9,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -19327,8 +19327,8 @@
       "price": 5.0,
       "selected_pct": 22.0,
       "transfer_activity": {
-        "transfers_in": 1135,
-        "transfers_out": 29,
+        "transfers_in": 1288,
+        "transfers_out": 36,
         "selected_in_pct": 6.0,
         "selected_out_pct": 0.0
       },
@@ -19394,8 +19394,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 1.0,
-        "category4": 6.2,
-        "category5": 5.8,
+        "category4": 6.0,
+        "category5": 5.2,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -19444,8 +19444,8 @@
       "price": 7.3,
       "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 20,
-        "transfers_out": 21,
+        "transfers_in": 30,
+        "transfers_out": 26,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -19512,7 +19512,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.2,
+        "category5": 0.3,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -19679,7 +19679,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 79,
+        "transfers_out": 94,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -19795,8 +19795,8 @@
       "price": 5.5,
       "selected_pct": 18.0,
       "transfer_activity": {
-        "transfers_in": 333,
-        "transfers_out": 80,
+        "transfers_in": 407,
+        "transfers_out": 103,
         "selected_in_pct": 2.0,
         "selected_out_pct": 0.0
       },
@@ -19862,8 +19862,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 0.0,
-        "category4": 1.8,
-        "category5": 2.1,
+        "category4": 1.9,
+        "category5": 2.4,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -19912,8 +19912,8 @@
       "price": 4.1,
       "selected_pct": 3.0,
       "transfer_activity": {
-        "transfers_in": 22,
-        "transfers_out": 79,
+        "transfers_in": 24,
+        "transfers_out": 96,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -19980,7 +19980,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.2,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -20030,7 +20030,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 3,
-        "transfers_out": 5,
+        "transfers_out": 6,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -20146,7 +20146,7 @@
       "price": 5.0,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 21,
+        "transfers_in": 26,
         "transfers_out": 10,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -20263,8 +20263,8 @@
       "price": 7.5,
       "selected_pct": 9.0,
       "transfer_activity": {
-        "transfers_in": 138,
-        "transfers_out": 95,
+        "transfers_in": 156,
+        "transfers_out": 118,
         "selected_in_pct": 1.0,
         "selected_out_pct": 1.0
       },
@@ -20330,7 +20330,7 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 0.0,
-        "category4": 0.8,
+        "category4": 0.7,
         "category5": 0.6,
         "category6": 0.0,
         "category7": 0.0,
@@ -20380,8 +20380,8 @@
       "price": 4.3,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 3,
-        "transfers_out": 7,
+        "transfers_in": 4,
+        "transfers_out": 8,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -20448,7 +20448,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -20498,7 +20498,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 5,
+        "transfers_out": 6,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -20614,8 +20614,8 @@
       "price": 6.0,
       "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 15,
-        "transfers_out": 20,
+        "transfers_in": 21,
+        "transfers_out": 26,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -20682,7 +20682,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.1,
+        "category5": 0.2,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -20731,8 +20731,8 @@
       "price": 8.2,
       "selected_pct": 3.0,
       "transfer_activity": {
-        "transfers_in": 10,
-        "transfers_out": 170,
+        "transfers_in": 12,
+        "transfers_out": 186,
         "selected_in_pct": 0.0,
         "selected_out_pct": 1.0
       },
@@ -20965,7 +20965,7 @@
       "price": 4.2,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 6,
+        "transfers_in": 7,
         "transfers_out": 1,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -21033,7 +21033,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -21082,8 +21082,8 @@
       "price": 6.9,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 2,
-        "transfers_out": 48,
+        "transfers_in": 3,
+        "transfers_out": 50,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -21150,7 +21150,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -21199,8 +21199,8 @@
       "price": 6.0,
       "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 16,
-        "transfers_out": 47,
+        "transfers_in": 18,
+        "transfers_out": 53,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -21267,7 +21267,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.2,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -21316,8 +21316,8 @@
       "price": 6.0,
       "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 5,
-        "transfers_out": 19,
+        "transfers_in": 7,
+        "transfers_out": 26,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -21384,7 +21384,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.2,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -21433,8 +21433,8 @@
       "price": 6.4,
       "selected_pct": 26.0,
       "transfer_activity": {
-        "transfers_in": 552,
-        "transfers_out": 228,
+        "transfers_in": 637,
+        "transfers_out": 268,
         "selected_in_pct": 3.0,
         "selected_out_pct": 1.0
       },
@@ -21501,7 +21501,7 @@
         "category2": 0.0,
         "category3": 4.0,
         "category4": 3.0,
-        "category5": 2.7,
+        "category5": 2.8,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -21551,7 +21551,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 1,
+        "transfers_out": 2,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -21901,8 +21901,8 @@
       "price": 4.5,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 0,
-        "transfers_out": 9,
+        "transfers_in": 1,
+        "transfers_out": 10,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -22019,7 +22019,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 5,
+        "transfers_out": 6,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -22136,7 +22136,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 18,
+        "transfers_out": 21,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -22252,8 +22252,8 @@
       "price": 4.4,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 2,
-        "transfers_out": 6,
+        "transfers_in": 4,
+        "transfers_out": 8,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -22320,7 +22320,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.0,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -22486,8 +22486,8 @@
       "price": 4.0,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 18,
-        "transfers_out": 10,
+        "transfers_in": 28,
+        "transfers_out": 12,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -22554,7 +22554,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.1,
+        "category5": 0.3,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -22603,7 +22603,7 @@
       "price": 3.8,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 2,
+        "transfers_in": 3,
         "transfers_out": 3,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -22671,7 +22671,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -22721,7 +22721,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 4,
-        "transfers_out": 5,
+        "transfers_out": 6,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -22788,7 +22788,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -22837,7 +22837,7 @@
       "price": 5.0,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 2,
+        "transfers_in": 3,
         "transfers_out": 1,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -22905,7 +22905,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -23071,8 +23071,8 @@
       "price": 6.2,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 7,
-        "transfers_out": 10,
+        "transfers_in": 11,
+        "transfers_out": 11,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -23138,7 +23138,7 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 0.0,
-        "category4": 0.0,
+        "category4": 0.1,
         "category5": 0.2,
         "category6": 0.0,
         "category7": 0.0,
@@ -23305,7 +23305,7 @@
       "price": 4.7,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 2,
+        "transfers_in": 3,
         "transfers_out": 0,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -23373,7 +23373,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -23423,7 +23423,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 4,
-        "transfers_out": 1,
+        "transfers_out": 2,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -23539,7 +23539,7 @@
       "price": 5.8,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 2,
+        "transfers_in": 3,
         "transfers_out": 1,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -23607,7 +23607,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.2,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -23890,8 +23890,8 @@
       "price": 3.8,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 41,
-        "transfers_out": 8,
+        "transfers_in": 48,
+        "transfers_out": 10,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -23958,7 +23958,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.2,
-        "category5": 0.5,
+        "category5": 0.3,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -24241,8 +24241,8 @@
       "price": 4.3,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 6,
-        "transfers_out": 1,
+        "transfers_in": 9,
+        "transfers_out": 3,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -24475,8 +24475,8 @@
       "price": 5.6,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 53,
-        "transfers_out": 24,
+        "transfers_in": 65,
+        "transfers_out": 33,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -24543,7 +24543,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.3,
-        "category5": 0.5,
+        "category5": 0.4,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -24593,14 +24593,14 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 7,
-        "transfers_out": 9,
+        "transfers_out": 16,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
       "active": true,
       "status": {
-        "code": "",
-        "label": "",
+        "code": "D",
+        "label": "Doubtful",
         "availability_text": "In contention to start next game"
       },
       "historical_stats": {
@@ -24660,7 +24660,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -25061,7 +25061,7 @@
       "selected_pct": 2.0,
       "transfer_activity": {
         "transfers_in": 12,
-        "transfers_out": 49,
+        "transfers_out": 55,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -25128,7 +25128,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -25178,7 +25178,7 @@
       "selected_pct": 2.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 19,
+        "transfers_out": 23,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -25245,7 +25245,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -25294,8 +25294,8 @@
       "price": 4.5,
       "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 3,
-        "transfers_out": 21,
+        "transfers_in": 4,
+        "transfers_out": 26,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -25362,7 +25362,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -25529,7 +25529,7 @@
       "selected_pct": 2.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 18,
+        "transfers_out": 22,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -25947,7 +25947,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -25997,7 +25997,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 16,
+        "transfers_out": 17,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -26347,7 +26347,7 @@
       "price": 5.5,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 1,
+        "transfers_in": 2,
         "transfers_out": 6,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -26415,7 +26415,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -26581,8 +26581,8 @@
       "price": 7.0,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 4,
-        "transfers_out": 23,
+        "transfers_in": 5,
+        "transfers_out": 25,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -26649,7 +26649,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -26699,7 +26699,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 6,
+        "transfers_out": 7,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -26815,8 +26815,8 @@
       "price": 6.0,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 3,
-        "transfers_out": 1,
+        "transfers_in": 4,
+        "transfers_out": 2,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -26883,7 +26883,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -27166,8 +27166,8 @@
       "price": 3.8,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 6,
-        "transfers_out": 16,
+        "transfers_in": 8,
+        "transfers_out": 19,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -27283,8 +27283,8 @@
       "price": 4.3,
       "selected_pct": 3.0,
       "transfer_activity": {
-        "transfers_in": 140,
-        "transfers_out": 21,
+        "transfers_in": 163,
+        "transfers_out": 29,
         "selected_in_pct": 1.0,
         "selected_out_pct": 0.0
       },
@@ -27351,7 +27351,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.8,
-        "category5": 0.9,
+        "category5": 0.7,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -27518,7 +27518,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 5,
+        "transfers_out": 7,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -28220,7 +28220,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 3,
+        "transfers_out": 4,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -28287,7 +28287,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -28453,7 +28453,7 @@
       "price": 5.0,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 3,
+        "transfers_in": 4,
         "transfers_out": 2,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -28521,7 +28521,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.2,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -28571,7 +28571,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 3,
+        "transfers_out": 4,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -28687,8 +28687,8 @@
       "price": 5.0,
       "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 8,
-        "transfers_out": 34,
+        "transfers_in": 9,
+        "transfers_out": 41,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -28755,7 +28755,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.2,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -28804,8 +28804,8 @@
       "price": 3.8,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 5,
-        "transfers_out": 6,
+        "transfers_in": 6,
+        "transfers_out": 7,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -28872,7 +28872,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -28921,8 +28921,8 @@
       "price": 4.3,
       "selected_pct": 7.0,
       "transfer_activity": {
-        "transfers_in": 33,
-        "transfers_out": 442,
+        "transfers_in": 39,
+        "transfers_out": 477,
         "selected_in_pct": 0.0,
         "selected_out_pct": 2.0
       },
@@ -29156,7 +29156,7 @@
       "selected_pct": 4.0,
       "transfer_activity": {
         "transfers_in": 7,
-        "transfers_out": 65,
+        "transfers_out": 72,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -29223,7 +29223,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -29390,7 +29390,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 18,
+        "transfers_out": 19,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -29507,7 +29507,7 @@
       "selected_pct": 3.0,
       "transfer_activity": {
         "transfers_in": 4,
-        "transfers_out": 93,
+        "transfers_out": 111,
         "selected_in_pct": 0.0,
         "selected_out_pct": 1.0
       },
@@ -29857,8 +29857,8 @@
       "price": 6.9,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 0,
-        "transfers_out": 5,
+        "transfers_in": 2,
+        "transfers_out": 7,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -29925,7 +29925,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.0,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -29974,8 +29974,8 @@
       "price": 6.9,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 3,
-        "transfers_out": 3,
+        "transfers_in": 7,
+        "transfers_out": 4,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -30208,8 +30208,8 @@
       "price": 7.2,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 3,
-        "transfers_out": 22,
+        "transfers_in": 5,
+        "transfers_out": 27,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -30325,8 +30325,8 @@
       "price": 5.0,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 2,
-        "transfers_out": 9,
+        "transfers_in": 3,
+        "transfers_out": 12,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -30393,7 +30393,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -30443,7 +30443,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 3,
-        "transfers_out": 1,
+        "transfers_out": 3,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -30559,8 +30559,8 @@
       "price": 4.7,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 2,
-        "transfers_out": 2,
+        "transfers_in": 3,
+        "transfers_out": 3,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -30627,7 +30627,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.3,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -30744,7 +30744,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -30793,8 +30793,8 @@
       "price": 4.9,
       "selected_pct": 5.0,
       "transfer_activity": {
-        "transfers_in": 22,
-        "transfers_out": 71,
+        "transfers_in": 27,
+        "transfers_out": 89,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -31144,7 +31144,7 @@
       "price": 5.8,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 1,
+        "transfers_in": 3,
         "transfers_out": 8,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -31212,7 +31212,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.2,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -31262,7 +31262,7 @@
       "selected_pct": 2.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 26,
+        "transfers_out": 31,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -31379,7 +31379,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 11,
+        "transfers_out": 13,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -31730,7 +31730,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 0,
+        "transfers_out": 1,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -31964,7 +31964,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 4,
+        "transfers_out": 5,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -32080,7 +32080,7 @@
       "price": 5.0,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 0,
+        "transfers_in": 1,
         "transfers_out": 1,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -32197,10 +32197,10 @@
       "price": 4.9,
       "selected_pct": 4.0,
       "transfer_activity": {
-        "transfers_in": 14,
-        "transfers_out": 78,
+        "transfers_in": 15,
+        "transfers_out": 139,
         "selected_in_pct": 0.0,
-        "selected_out_pct": 0.0
+        "selected_out_pct": 1.0
       },
       "active": true,
       "status": {
@@ -32265,7 +32265,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.3,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -32315,7 +32315,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 2,
+        "transfers_out": 3,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -32548,8 +32548,8 @@
       "price": 4.6,
       "selected_pct": 4.0,
       "transfer_activity": {
-        "transfers_in": 114,
-        "transfers_out": 31,
+        "transfers_in": 132,
+        "transfers_out": 39,
         "selected_in_pct": 1.0,
         "selected_out_pct": 0.0
       },
@@ -32616,7 +32616,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.6,
-        "category5": 0.5,
+        "category5": 0.6,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -32666,7 +32666,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 15,
+        "transfers_out": 18,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -32782,8 +32782,8 @@
       "price": 4.1,
       "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 17,
-        "transfers_out": 62,
+        "transfers_in": 19,
+        "transfers_out": 73,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -32850,7 +32850,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.2,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -32899,8 +32899,8 @@
       "price": 3.9,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 9,
-        "transfers_out": 6,
+        "transfers_in": 11,
+        "transfers_out": 7,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -33016,8 +33016,8 @@
       "price": 4.9,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 10,
-        "transfers_out": 7,
+        "transfers_in": 13,
+        "transfers_out": 9,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -33250,8 +33250,8 @@
       "price": 7.5,
       "selected_pct": 5.0,
       "transfer_activity": {
-        "transfers_in": 28,
-        "transfers_out": 97,
+        "transfers_in": 34,
+        "transfers_out": 119,
         "selected_in_pct": 0.0,
         "selected_out_pct": 1.0
       },
@@ -34069,8 +34069,8 @@
       "price": 5.0,
       "selected_pct": 3.0,
       "transfer_activity": {
-        "transfers_in": 21,
-        "transfers_out": 68,
+        "transfers_in": 23,
+        "transfers_out": 85,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -34137,7 +34137,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.2,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -34186,7 +34186,7 @@
       "price": 4.0,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 3,
+        "transfers_in": 4,
         "transfers_out": 3,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -34254,7 +34254,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -34304,7 +34304,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 6,
-        "transfers_out": 5,
+        "transfers_out": 6,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -34371,7 +34371,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -34420,7 +34420,7 @@
       "price": 4.0,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 1,
+        "transfers_in": 2,
         "transfers_out": 7,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -34488,7 +34488,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -34771,8 +34771,8 @@
       "price": 6.4,
       "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 8,
-        "transfers_out": 32,
+        "transfers_in": 9,
+        "transfers_out": 37,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -34839,7 +34839,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -35356,8 +35356,8 @@
       "price": 4.6,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 0,
-        "transfers_out": 32,
+        "transfers_in": 1,
+        "transfers_out": 33,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -35473,8 +35473,8 @@
       "price": 6.3,
       "selected_pct": 10.0,
       "transfer_activity": {
-        "transfers_in": 539,
-        "transfers_out": 129,
+        "transfers_in": 631,
+        "transfers_out": 160,
         "selected_in_pct": 3.0,
         "selected_out_pct": 1.0
       },
@@ -35541,7 +35541,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 3.0,
-        "category5": 2.1,
+        "category5": 2.9,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -35590,8 +35590,8 @@
       "price": 4.6,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 23,
-        "transfers_out": 26,
+        "transfers_in": 26,
+        "transfers_out": 30,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -35658,7 +35658,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.2,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -35707,8 +35707,8 @@
       "price": 5.9,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 0,
-        "transfers_out": 1,
+        "transfers_in": 1,
+        "transfers_out": 3,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -35942,7 +35942,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 8,
-        "transfers_out": 1,
+        "transfers_out": 2,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -36175,8 +36175,8 @@
       "price": 7.0,
       "selected_pct": 6.0,
       "transfer_activity": {
-        "transfers_in": 34,
-        "transfers_out": 129,
+        "transfers_in": 35,
+        "transfers_out": 151,
         "selected_in_pct": 0.0,
         "selected_out_pct": 1.0
       },
@@ -36409,16 +36409,16 @@
       "price": 5.9,
       "selected_pct": 11.0,
       "transfer_activity": {
-        "transfers_in": 9,
-        "transfers_out": 617,
+        "transfers_in": 19,
+        "transfers_out": 638,
         "selected_in_pct": 0.0,
         "selected_out_pct": 3.0
       },
       "active": true,
       "status": {
-        "code": "I",
-        "label": "Injured",
-        "availability_text": "Unlikely to start next game"
+        "code": "",
+        "label": "",
+        "availability_text": "In contention to start next game"
       },
       "historical_stats": {
         "season": "2026/27",
@@ -36477,7 +36477,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.2,
+        "category5": 0.3,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -36526,8 +36526,8 @@
       "price": 4.2,
       "selected_pct": 4.0,
       "transfer_activity": {
-        "transfers_in": 125,
-        "transfers_out": 34,
+        "transfers_in": 152,
+        "transfers_out": 40,
         "selected_in_pct": 1.0,
         "selected_out_pct": 0.0
       },
@@ -36594,7 +36594,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.7,
-        "category5": 1.3,
+        "category5": 1.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -36643,8 +36643,8 @@
       "price": 4.0,
       "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 15,
-        "transfers_out": 6,
+        "transfers_in": 21,
+        "transfers_out": 8,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -36711,7 +36711,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.1,
+        "category5": 0.2,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -36760,8 +36760,8 @@
       "price": 5.0,
       "selected_pct": 4.0,
       "transfer_activity": {
-        "transfers_in": 14,
-        "transfers_out": 57,
+        "transfers_in": 15,
+        "transfers_out": 62,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -36875,10 +36875,10 @@
       "position": "DEF",
       "position_id": 2,
       "price": 5.4,
-      "selected_pct": 11.0,
+      "selected_pct": 12.0,
       "transfer_activity": {
-        "transfers_in": 561,
-        "transfers_out": 54,
+        "transfers_in": 680,
+        "transfers_out": 70,
         "selected_in_pct": 3.0,
         "selected_out_pct": 0.0
       },
@@ -36944,8 +36944,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 0.0,
-        "category4": 3.1,
-        "category5": 3.8,
+        "category4": 3.2,
+        "category5": 3.6,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -37112,7 +37112,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 14,
+        "transfers_out": 15,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -37229,7 +37229,7 @@
       "selected_pct": 3.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 116,
+        "transfers_out": 125,
         "selected_in_pct": 0.0,
         "selected_out_pct": 1.0
       },
@@ -37345,8 +37345,8 @@
       "price": 5.0,
       "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 19,
-        "transfers_out": 9,
+        "transfers_in": 22,
+        "transfers_out": 10,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -37413,7 +37413,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.2,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -37463,7 +37463,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 2,
+        "transfers_out": 3,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -37813,8 +37813,8 @@
       "price": 8.4,
       "selected_pct": 9.0,
       "transfer_activity": {
-        "transfers_in": 36,
-        "transfers_out": 122,
+        "transfers_in": 43,
+        "transfers_out": 134,
         "selected_in_pct": 0.0,
         "selected_out_pct": 1.0
       },
@@ -37881,7 +37881,7 @@
         "category2": 0.0,
         "category3": 1.0,
         "category4": 0.2,
-        "category5": 0.3,
+        "category5": 0.2,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -38047,8 +38047,8 @@
       "price": 9.5,
       "selected_pct": 26.0,
       "transfer_activity": {
-        "transfers_in": 408,
-        "transfers_out": 123,
+        "transfers_in": 525,
+        "transfers_out": 147,
         "selected_in_pct": 2.0,
         "selected_out_pct": 1.0
       },
@@ -38114,8 +38114,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 5.0,
-        "category4": 2.2,
-        "category5": 4.2,
+        "category4": 2.5,
+        "category5": 3.9,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -38164,8 +38164,8 @@
       "price": 7.0,
       "selected_pct": 6.0,
       "transfer_activity": {
-        "transfers_in": 433,
-        "transfers_out": 99,
+        "transfers_in": 437,
+        "transfers_out": 193,
         "selected_in_pct": 2.0,
         "selected_out_pct": 1.0
       },
@@ -38231,8 +38231,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 0.0,
-        "category4": 2.4,
-        "category5": 0.4,
+        "category4": 2.1,
+        "category5": 0.2,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -38398,8 +38398,8 @@
       "price": 5.0,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 4,
-        "transfers_out": 39,
+        "transfers_in": 5,
+        "transfers_out": 43,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -38466,7 +38466,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.2,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -38515,8 +38515,8 @@
       "price": 4.0,
       "selected_pct": 8.0,
       "transfer_activity": {
-        "transfers_in": 231,
-        "transfers_out": 42,
+        "transfers_in": 298,
+        "transfers_out": 48,
         "selected_in_pct": 1.0,
         "selected_out_pct": 0.0
       },
@@ -38582,8 +38582,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 0.0,
-        "category4": 1.3,
-        "category5": 2.4,
+        "category4": 1.4,
+        "category5": 2.3,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -38632,8 +38632,8 @@
       "price": 5.5,
       "selected_pct": 4.0,
       "transfer_activity": {
-        "transfers_in": 27,
-        "transfers_out": 46,
+        "transfers_in": 29,
+        "transfers_out": 53,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -38699,7 +38699,7 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 0.0,
-        "category4": 0.2,
+        "category4": 0.1,
         "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
@@ -38866,9 +38866,9 @@
       "price": 5.1,
       "selected_pct": 4.0,
       "transfer_activity": {
-        "transfers_in": 84,
-        "transfers_out": 95,
-        "selected_in_pct": 0.0,
+        "transfers_in": 112,
+        "transfers_out": 112,
+        "selected_in_pct": 1.0,
         "selected_out_pct": 1.0
       },
       "active": true,
@@ -38983,8 +38983,8 @@
       "price": 6.4,
       "selected_pct": 5.0,
       "transfer_activity": {
-        "transfers_in": 16,
-        "transfers_out": 60,
+        "transfers_in": 18,
+        "transfers_out": 94,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -39051,7 +39051,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.3,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -39101,14 +39101,14 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 0,
+        "transfers_out": 2,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
       "active": true,
       "status": {
-        "code": "",
-        "label": "",
+        "code": "D",
+        "label": "Doubtful",
         "availability_text": "Unlikely to start next game"
       },
       "historical_stats": {
@@ -39217,8 +39217,8 @@
       "price": 6.1,
       "selected_pct": 4.0,
       "transfer_activity": {
-        "transfers_in": 179,
-        "transfers_out": 20,
+        "transfers_in": 234,
+        "transfers_out": 26,
         "selected_in_pct": 1.0,
         "selected_out_pct": 0.0
       },
@@ -39284,8 +39284,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 0.0,
-        "category4": 1.0,
-        "category5": 1.5,
+        "category4": 1.1,
+        "category5": 1.8,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -39335,7 +39335,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 11,
-        "transfers_out": 11,
+        "transfers_out": 16,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -39402,7 +39402,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -39451,8 +39451,8 @@
       "price": 4.9,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 2,
-        "transfers_out": 2,
+        "transfers_in": 3,
+        "transfers_out": 3,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -39519,7 +39519,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -39685,8 +39685,8 @@
       "price": 5.0,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 1,
-        "transfers_out": 6,
+        "transfers_in": 2,
+        "transfers_out": 10,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -39753,7 +39753,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -39802,8 +39802,8 @@
       "price": 6.5,
       "selected_pct": 11.0,
       "transfer_activity": {
-        "transfers_in": 78,
-        "transfers_out": 107,
+        "transfers_in": 104,
+        "transfers_out": 120,
         "selected_in_pct": 0.0,
         "selected_out_pct": 1.0
       },
@@ -39869,8 +39869,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 0.0,
-        "category4": 0.4,
-        "category5": 0.6,
+        "category4": 0.5,
+        "category5": 0.8,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -39920,7 +39920,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 5,
-        "transfers_out": 4,
+        "transfers_out": 5,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -40154,7 +40154,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 7,
+        "transfers_out": 8,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -40270,7 +40270,7 @@
       "price": 4.0,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 1,
+        "transfers_in": 2,
         "transfers_out": 3,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -40338,7 +40338,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.2,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -40388,7 +40388,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 4,
+        "transfers_out": 5,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -40621,8 +40621,8 @@
       "price": 3.8,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 5,
-        "transfers_out": 6,
+        "transfers_in": 6,
+        "transfers_out": 7,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -40689,7 +40689,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -40738,8 +40738,8 @@
       "price": 4.6,
       "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 19,
-        "transfers_out": 16,
+        "transfers_in": 23,
+        "transfers_out": 20,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -40856,7 +40856,7 @@
       "selected_pct": 2.0,
       "transfer_activity": {
         "transfers_in": 11,
-        "transfers_out": 26,
+        "transfers_out": 33,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -40973,7 +40973,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 4,
+        "transfers_out": 5,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -41090,7 +41090,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 13,
+        "transfers_out": 17,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -41207,7 +41207,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 15,
+        "transfers_out": 18,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -41792,7 +41792,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 1,
+        "transfers_out": 2,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -41908,8 +41908,8 @@
       "price": 7.0,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 6,
-        "transfers_out": 26,
+        "transfers_in": 10,
+        "transfers_out": 30,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -41975,7 +41975,7 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 0.0,
-        "category4": 0.0,
+        "category4": 0.1,
         "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
@@ -42611,7 +42611,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 6,
+        "transfers_out": 7,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -42844,8 +42844,8 @@
       "price": 4.5,
       "selected_pct": 4.0,
       "transfer_activity": {
-        "transfers_in": 53,
-        "transfers_out": 74,
+        "transfers_in": 54,
+        "transfers_out": 94,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -42912,7 +42912,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.3,
-        "category5": 0.5,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -43029,7 +43029,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -43664,7 +43664,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 6,
-        "transfers_out": 10,
+        "transfers_out": 12,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -43780,15 +43780,15 @@
       "price": 6.5,
       "selected_pct": 3.0,
       "transfer_activity": {
-        "transfers_in": 3,
-        "transfers_out": 85,
+        "transfers_in": 4,
+        "transfers_out": 96,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
       "active": true,
       "status": {
-        "code": "D",
-        "label": "Doubtful",
+        "code": "",
+        "label": "",
         "availability_text": "In contention to start next game"
       },
       "historical_stats": {
@@ -43848,7 +43848,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.2,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -44014,7 +44014,7 @@
       "price": 4.4,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 1,
+        "transfers_in": 2,
         "transfers_out": 2,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -44082,7 +44082,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.7,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -44483,7 +44483,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 7,
+        "transfers_out": 8,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -44600,7 +44600,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 3,
+        "transfers_out": 4,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -44716,8 +44716,8 @@
       "price": 4.5,
       "selected_pct": 3.0,
       "transfer_activity": {
-        "transfers_in": 4,
-        "transfers_out": 60,
+        "transfers_in": 5,
+        "transfers_out": 68,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -44784,7 +44784,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -44834,7 +44834,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 15,
+        "transfers_out": 17,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -45653,7 +45653,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 4,
+        "transfers_out": 5,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -45770,7 +45770,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 11,
+        "transfers_out": 14,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -46120,8 +46120,8 @@
       "price": 5.0,
       "selected_pct": 34.0,
       "transfer_activity": {
-        "transfers_in": 410,
-        "transfers_out": 123,
+        "transfers_in": 478,
+        "transfers_out": 148,
         "selected_in_pct": 2.0,
         "selected_out_pct": 1.0
       },
@@ -46187,8 +46187,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 0.0,
-        "category4": 2.3,
-        "category5": 1.6,
+        "category4": 2.2,
+        "category5": 2.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -46237,8 +46237,8 @@
       "price": 4.2,
       "selected_pct": 6.0,
       "transfer_activity": {
-        "transfers_in": 14,
-        "transfers_out": 139,
+        "transfers_in": 19,
+        "transfers_out": 168,
         "selected_in_pct": 0.0,
         "selected_out_pct": 1.0
       },
@@ -46305,7 +46305,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.7,
+        "category5": 0.2,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -46355,7 +46355,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 1,
+        "transfers_out": 2,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -46586,10 +46586,10 @@
       "position": "DEF",
       "position_id": 2,
       "price": 4.1,
-      "selected_pct": 1.0,
+      "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 20,
-        "transfers_out": 4,
+        "transfers_in": 27,
+        "transfers_out": 5,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -46656,7 +46656,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.1,
+        "category5": 0.2,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -46705,8 +46705,8 @@
       "price": 6.1,
       "selected_pct": 23.0,
       "transfer_activity": {
-        "transfers_in": 572,
-        "transfers_out": 78,
+        "transfers_in": 676,
+        "transfers_out": 89,
         "selected_in_pct": 3.0,
         "selected_out_pct": 0.0
       },
@@ -46772,8 +46772,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 0.0,
-        "category4": 3.1,
-        "category5": 2.8,
+        "category4": 3.2,
+        "category5": 3.4,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -46939,8 +46939,8 @@
       "price": 8.8,
       "selected_pct": 12.0,
       "transfer_activity": {
-        "transfers_in": 35,
-        "transfers_out": 222,
+        "transfers_in": 48,
+        "transfers_out": 245,
         "selected_in_pct": 0.0,
         "selected_out_pct": 1.0
       },
@@ -47007,7 +47007,7 @@
         "category2": 0.0,
         "category3": 1.0,
         "category4": 0.2,
-        "category5": 0.3,
+        "category5": 0.4,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -47056,7 +47056,7 @@
       "price": 5.0,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 1,
+        "transfers_in": 2,
         "transfers_out": 0,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -47124,7 +47124,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -47641,8 +47641,8 @@
       "price": 6.6,
       "selected_pct": 19.0,
       "transfer_activity": {
-        "transfers_in": 828,
-        "transfers_out": 48,
+        "transfers_in": 1001,
+        "transfers_out": 61,
         "selected_in_pct": 5.0,
         "selected_out_pct": 0.0
       },
@@ -47708,8 +47708,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 3.0,
-        "category4": 4.5,
-        "category5": 4.8,
+        "category4": 4.7,
+        "category5": 5.6,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -47756,10 +47756,10 @@
       "position": "FWD",
       "position_id": 4,
       "price": 6.7,
-      "selected_pct": 16.0,
+      "selected_pct": 17.0,
       "transfer_activity": {
-        "transfers_in": 337,
-        "transfers_out": 69,
+        "transfers_in": 400,
+        "transfers_out": 89,
         "selected_in_pct": 2.0,
         "selected_out_pct": 0.0
       },
@@ -47826,7 +47826,7 @@
         "category2": 0.0,
         "category3": 2.0,
         "category4": 1.9,
-        "category5": 2.5,
+        "category5": 2.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -47992,8 +47992,8 @@
       "price": 8.1,
       "selected_pct": 17.0,
       "transfer_activity": {
-        "transfers_in": 99,
-        "transfers_out": 238,
+        "transfers_in": 113,
+        "transfers_out": 275,
         "selected_in_pct": 1.0,
         "selected_out_pct": 1.0
       },
@@ -48227,14 +48227,14 @@
       "selected_pct": 3.0,
       "transfer_activity": {
         "transfers_in": 15,
-        "transfers_out": 33,
+        "transfers_out": 51,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
       "active": true,
       "status": {
-        "code": "",
-        "label": "",
+        "code": "D",
+        "label": "Doubtful",
         "availability_text": "In contention to start next game"
       },
       "historical_stats": {
@@ -48343,7 +48343,7 @@
       "price": 6.2,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 23,
+        "transfers_in": 25,
         "transfers_out": 7,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -48694,8 +48694,8 @@
       "price": 4.5,
       "selected_pct": 5.0,
       "transfer_activity": {
-        "transfers_in": 5,
-        "transfers_out": 109,
+        "transfers_in": 11,
+        "transfers_out": 128,
         "selected_in_pct": 0.0,
         "selected_out_pct": 1.0
       },
@@ -48761,8 +48761,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 0.0,
-        "category4": 0.0,
-        "category5": 0.1,
+        "category4": 0.1,
+        "category5": 0.2,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -48812,7 +48812,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 7,
+        "transfers_out": 8,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -49045,8 +49045,8 @@
       "price": 4.0,
       "selected_pct": 12.0,
       "transfer_activity": {
-        "transfers_in": 393,
-        "transfers_out": 66,
+        "transfers_in": 481,
+        "transfers_out": 75,
         "selected_in_pct": 2.0,
         "selected_out_pct": 0.0
       },
@@ -49112,8 +49112,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 0.0,
-        "category4": 2.2,
-        "category5": 2.3,
+        "category4": 2.3,
+        "category5": 2.7,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -49163,7 +49163,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 5,
+        "transfers_out": 7,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -49279,7 +49279,7 @@
       "price": 4.5,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 0,
+        "transfers_in": 1,
         "transfers_out": 0,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -49631,7 +49631,7 @@
       "selected_pct": 5.0,
       "transfer_activity": {
         "transfers_in": 13,
-        "transfers_out": 164,
+        "transfers_out": 175,
         "selected_in_pct": 0.0,
         "selected_out_pct": 1.0
       },
@@ -49698,7 +49698,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -49864,8 +49864,8 @@
       "price": 5.0,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 13,
-        "transfers_out": 14,
+        "transfers_in": 15,
+        "transfers_out": 17,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -49932,7 +49932,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.2,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -50216,14 +50216,14 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 5,
+        "transfers_out": 8,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
       "active": true,
       "status": {
-        "code": "",
-        "label": "",
+        "code": "D",
+        "label": "Doubtful",
         "availability_text": "In contention to start next game"
       },
       "historical_stats": {
@@ -50450,7 +50450,7 @@
       "selected_pct": 3.0,
       "transfer_activity": {
         "transfers_in": 4,
-        "transfers_out": 60,
+        "transfers_out": 70,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -50566,8 +50566,8 @@
       "price": 7.1,
       "selected_pct": 28.0,
       "transfer_activity": {
-        "transfers_in": 515,
-        "transfers_out": 65,
+        "transfers_in": 655,
+        "transfers_out": 90,
         "selected_in_pct": 3.0,
         "selected_out_pct": 0.0
       },
@@ -50633,8 +50633,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 1.0,
-        "category4": 2.8,
-        "category5": 2.7,
+        "category4": 3.1,
+        "category5": 4.3,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -51034,15 +51034,15 @@
       "price": 5.8,
       "selected_pct": 11.0,
       "transfer_activity": {
-        "transfers_in": 163,
-        "transfers_out": 129,
+        "transfers_in": 169,
+        "transfers_out": 291,
         "selected_in_pct": 1.0,
         "selected_out_pct": 1.0
       },
       "active": true,
       "status": {
-        "code": "",
-        "label": "",
+        "code": "D",
+        "label": "Doubtful",
         "availability_text": "In contention to start next game"
       },
       "historical_stats": {
@@ -51101,8 +51101,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 0.0,
-        "category4": 0.9,
-        "category5": 0.9,
+        "category4": 0.8,
+        "category5": 0.2,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -51502,8 +51502,8 @@
       "price": 4.5,
       "selected_pct": 3.0,
       "transfer_activity": {
-        "transfers_in": 29,
-        "transfers_out": 9,
+        "transfers_in": 37,
+        "transfers_out": 11,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -51620,15 +51620,15 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 20,
+        "transfers_out": 25,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
       "active": true,
       "status": {
-        "code": "",
-        "label": "",
-        "availability_text": "In contention to start next game"
+        "code": "I",
+        "label": "Injured",
+        "availability_text": "Unlikely to start next game"
       },
       "historical_stats": {
         "season": "2026/27",
@@ -51737,7 +51737,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 14,
+        "transfers_out": 15,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -51853,8 +51853,8 @@
       "price": 4.0,
       "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 0,
-        "transfers_out": 8,
+        "transfers_in": 1,
+        "transfers_out": 10,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -51970,8 +51970,8 @@
       "price": 3.8,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 2,
-        "transfers_out": 14,
+        "transfers_in": 3,
+        "transfers_out": 15,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -52038,7 +52038,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -52088,7 +52088,7 @@
       "selected_pct": 3.0,
       "transfer_activity": {
         "transfers_in": 3,
-        "transfers_out": 40,
+        "transfers_out": 45,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -52321,8 +52321,8 @@
       "price": 3.9,
       "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 4,
-        "transfers_out": 10,
+        "transfers_in": 5,
+        "transfers_out": 12,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -52389,7 +52389,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.2,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -52439,7 +52439,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 7,
+        "transfers_out": 8,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -52555,8 +52555,8 @@
       "price": 5.0,
       "selected_pct": 3.0,
       "transfer_activity": {
-        "transfers_in": 54,
-        "transfers_out": 49,
+        "transfers_in": 61,
+        "transfers_out": 58,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -52623,7 +52623,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.3,
-        "category5": 0.3,
+        "category5": 0.2,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -52907,15 +52907,15 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 3,
+        "transfers_out": 4,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
       "active": true,
       "status": {
-        "code": "",
-        "label": "",
-        "availability_text": "In contention to start next game"
+        "code": "I",
+        "label": "Injured",
+        "availability_text": "Unlikely to start next game"
       },
       "historical_stats": {
         "season": "2026/27",
@@ -53023,7 +53023,7 @@
       "price": 4.7,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 15,
+        "transfers_in": 19,
         "transfers_out": 1,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -53257,7 +53257,7 @@
       "price": 4.0,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 0,
+        "transfers_in": 2,
         "transfers_out": 0,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -53325,7 +53325,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.0,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -53375,7 +53375,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 4,
-        "transfers_out": 10,
+        "transfers_out": 15,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -53491,8 +53491,8 @@
       "price": 4.4,
       "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 12,
-        "transfers_out": 19,
+        "transfers_in": 13,
+        "transfers_out": 28,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -53559,7 +53559,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.2,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -53609,7 +53609,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 7,
+        "transfers_out": 8,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -53725,8 +53725,8 @@
       "price": 5.5,
       "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 27,
-        "transfers_out": 30,
+        "transfers_in": 34,
+        "transfers_out": 37,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -53842,8 +53842,8 @@
       "price": 4.5,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 5,
-        "transfers_out": 13,
+        "transfers_in": 6,
+        "transfers_out": 15,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -53910,7 +53910,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -53959,8 +53959,8 @@
       "price": 7.4,
       "selected_pct": 13.0,
       "transfer_activity": {
-        "transfers_in": 105,
-        "transfers_out": 194,
+        "transfers_in": 116,
+        "transfers_out": 218,
         "selected_in_pct": 1.0,
         "selected_out_pct": 1.0
       },
@@ -54026,8 +54026,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 0.0,
-        "category4": 0.6,
-        "category5": 0.7,
+        "category4": 0.5,
+        "category5": 0.4,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -54077,14 +54077,14 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 27,
+        "transfers_out": 33,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
       "active": true,
       "status": {
-        "code": "",
-        "label": "",
+        "code": "I",
+        "label": "Injured",
         "availability_text": "Unlikely to start next game"
       },
       "historical_stats": {
@@ -54427,8 +54427,8 @@
       "price": 5.0,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 12,
-        "transfers_out": 21,
+        "transfers_in": 15,
+        "transfers_out": 25,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -54662,7 +54662,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 11,
+        "transfers_out": 12,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -54895,7 +54895,7 @@
       "price": 4.5,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 0,
+        "transfers_in": 1,
         "transfers_out": 0,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -55247,7 +55247,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 3,
-        "transfers_out": 11,
+        "transfers_out": 12,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -55831,8 +55831,8 @@
       "price": 4.0,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 3,
-        "transfers_out": 6,
+        "transfers_in": 5,
+        "transfers_out": 8,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -55948,8 +55948,8 @@
       "price": 4.6,
       "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 2,
-        "transfers_out": 56,
+        "transfers_in": 3,
+        "transfers_out": 77,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -56016,7 +56016,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -56066,7 +56066,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 18,
-        "transfers_out": 3,
+        "transfers_out": 5,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -56133,7 +56133,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -56416,7 +56416,7 @@
       "price": 4.0,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 8,
+        "transfers_in": 9,
         "transfers_out": 2,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -56484,7 +56484,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -56650,8 +56650,8 @@
       "price": 5.0,
       "selected_pct": 3.0,
       "transfer_activity": {
-        "transfers_in": 29,
-        "transfers_out": 20,
+        "transfers_in": 34,
+        "transfers_out": 22,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -56718,7 +56718,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.2,
-        "category5": 0.3,
+        "category5": 0.2,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -56767,8 +56767,8 @@
       "price": 4.6,
       "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 11,
-        "transfers_out": 30,
+        "transfers_in": 14,
+        "transfers_out": 34,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -56835,7 +56835,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.2,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -56884,8 +56884,8 @@
       "price": 4.0,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 17,
-        "transfers_out": 19,
+        "transfers_in": 20,
+        "transfers_out": 20,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -57353,7 +57353,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 2,
+        "transfers_out": 3,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -57470,7 +57470,7 @@
       "selected_pct": 3.0,
       "transfer_activity": {
         "transfers_in": 23,
-        "transfers_out": 38,
+        "transfers_out": 40,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -57586,8 +57586,8 @@
       "price": 6.8,
       "selected_pct": 7.0,
       "transfer_activity": {
-        "transfers_in": 193,
-        "transfers_out": 159,
+        "transfers_in": 237,
+        "transfers_out": 176,
         "selected_in_pct": 1.0,
         "selected_out_pct": 1.0
       },
@@ -57654,7 +57654,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 1.1,
-        "category5": 0.8,
+        "category5": 1.3,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -57703,8 +57703,8 @@
       "price": 7.4,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 5,
-        "transfers_out": 34,
+        "transfers_in": 6,
+        "transfers_out": 38,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -57771,7 +57771,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -57821,7 +57821,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 7,
+        "transfers_out": 8,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -57937,8 +57937,8 @@
       "price": 4.9,
       "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 31,
-        "transfers_out": 29,
+        "transfers_in": 40,
+        "transfers_out": 33,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -58005,7 +58005,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.2,
-        "category5": 0.5,
+        "category5": 0.3,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -58288,7 +58288,7 @@
       "price": 4.0,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 1,
+        "transfers_in": 2,
         "transfers_out": 6,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -58356,7 +58356,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -58639,7 +58639,7 @@
       "price": 4.5,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 1,
+        "transfers_in": 2,
         "transfers_out": 1,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -58707,7 +58707,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -58756,7 +58756,7 @@
       "price": 4.5,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 3,
+        "transfers_in": 4,
         "transfers_out": 0,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -58824,7 +58824,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.6,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -59058,7 +59058,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -59458,7 +59458,7 @@
       "price": 5.5,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 8,
+        "transfers_in": 10,
         "transfers_out": 6,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -59525,7 +59525,7 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 0.0,
-        "category4": 0.0,
+        "category4": 0.1,
         "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
@@ -59576,7 +59576,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 11,
+        "transfers_out": 12,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -59692,8 +59692,8 @@
       "price": 8.1,
       "selected_pct": 9.0,
       "transfer_activity": {
-        "transfers_in": 20,
-        "transfers_out": 603,
+        "transfers_in": 23,
+        "transfers_out": 634,
         "selected_in_pct": 0.0,
         "selected_out_pct": 3.0
       },
@@ -59760,7 +59760,7 @@
         "category2": 0.0,
         "category3": 1.0,
         "category4": 0.1,
-        "category5": 0.2,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -60044,7 +60044,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 6,
+        "transfers_out": 7,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -60277,8 +60277,8 @@
       "price": 5.0,
       "selected_pct": 3.0,
       "transfer_activity": {
-        "transfers_in": 12,
-        "transfers_out": 43,
+        "transfers_in": 13,
+        "transfers_out": 50,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -60345,7 +60345,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -60511,8 +60511,8 @@
       "price": 6.0,
       "selected_pct": 8.0,
       "transfer_activity": {
-        "transfers_in": 150,
-        "transfers_out": 98,
+        "transfers_in": 163,
+        "transfers_out": 110,
         "selected_in_pct": 1.0,
         "selected_out_pct": 1.0
       },
@@ -60745,8 +60745,8 @@
       "price": 5.0,
       "selected_pct": 3.0,
       "transfer_activity": {
-        "transfers_in": 44,
-        "transfers_out": 20,
+        "transfers_in": 60,
+        "transfers_out": 24,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -60812,8 +60812,8 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 0.0,
-        "category4": 0.2,
-        "category5": 0.1,
+        "category4": 0.3,
+        "category5": 0.5,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -60862,8 +60862,8 @@
       "price": 4.4,
       "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 9,
-        "transfers_out": 15,
+        "transfers_in": 11,
+        "transfers_out": 19,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -61096,7 +61096,7 @@
       "price": 4.0,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 1,
+        "transfers_in": 2,
         "transfers_out": 3,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -61164,7 +61164,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.3,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -61214,7 +61214,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 4,
+        "transfers_out": 5,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -61681,8 +61681,8 @@
       "price": 4.0,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 9,
-        "transfers_out": 10,
+        "transfers_in": 15,
+        "transfers_out": 13,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -61916,7 +61916,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 2,
+        "transfers_out": 3,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -62032,7 +62032,7 @@
       "price": 5.0,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 0,
+        "transfers_in": 1,
         "transfers_out": 2,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -62149,8 +62149,8 @@
       "price": 7.6,
       "selected_pct": 9.0,
       "transfer_activity": {
-        "transfers_in": 121,
-        "transfers_out": 174,
+        "transfers_in": 149,
+        "transfers_out": 230,
         "selected_in_pct": 1.0,
         "selected_out_pct": 1.0
       },
@@ -62267,7 +62267,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 16,
-        "transfers_out": 19,
+        "transfers_out": 29,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -62383,7 +62383,7 @@
       "price": 6.3,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 22,
+        "transfers_in": 26,
         "transfers_out": 1,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -62451,7 +62451,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.4,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -62685,7 +62685,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -62734,7 +62734,7 @@
       "price": 4.5,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 0,
+        "transfers_in": 3,
         "transfers_out": 5,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -62802,7 +62802,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.0,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -62851,8 +62851,8 @@
       "price": 4.0,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 12,
-        "transfers_out": 13,
+        "transfers_in": 13,
+        "transfers_out": 17,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -62919,7 +62919,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.3,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -62968,8 +62968,8 @@
       "price": 4.9,
       "selected_pct": 3.0,
       "transfer_activity": {
-        "transfers_in": 13,
-        "transfers_out": 58,
+        "transfers_in": 15,
+        "transfers_out": 69,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -63085,7 +63085,7 @@
       "price": 4.5,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 1,
+        "transfers_in": 2,
         "transfers_out": 1,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -63153,7 +63153,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -63319,8 +63319,8 @@
       "price": 6.0,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 7,
-        "transfers_out": 6,
+        "transfers_in": 8,
+        "transfers_out": 7,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -63387,7 +63387,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.2,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -63436,8 +63436,8 @@
       "price": 5.1,
       "selected_pct": 2.0,
       "transfer_activity": {
-        "transfers_in": 39,
-        "transfers_out": 56,
+        "transfers_in": 44,
+        "transfers_out": 68,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -63504,7 +63504,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.2,
-        "category5": 0.5,
+        "category5": 0.2,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -63553,8 +63553,8 @@
       "price": 5.9,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 19,
-        "transfers_out": 24,
+        "transfers_in": 22,
+        "transfers_out": 26,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -63621,7 +63621,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.2,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -63671,7 +63671,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 12,
-        "transfers_out": 21,
+        "transfers_out": 33,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -63788,7 +63788,7 @@
       "selected_pct": 2.0,
       "transfer_activity": {
         "transfers_in": 17,
-        "transfers_out": 26,
+        "transfers_out": 28,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -63904,7 +63904,7 @@
       "price": 4.3,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 1,
+        "transfers_in": 2,
         "transfers_out": 1,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -63972,7 +63972,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -64019,10 +64019,10 @@
       "position": "MID",
       "position_id": 3,
       "price": 8.5,
-      "selected_pct": 18.0,
+      "selected_pct": 19.0,
       "transfer_activity": {
-        "transfers_in": 465,
-        "transfers_out": 130,
+        "transfers_in": 551,
+        "transfers_out": 155,
         "selected_in_pct": 3.0,
         "selected_out_pct": 1.0
       },
@@ -64089,7 +64089,7 @@
         "category2": 0.0,
         "category3": 2.0,
         "category4": 2.6,
-        "category5": 2.8,
+        "category5": 2.7,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -64139,7 +64139,7 @@
       "selected_pct": 3.0,
       "transfer_activity": {
         "transfers_in": 7,
-        "transfers_out": 38,
+        "transfers_out": 40,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -64206,7 +64206,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -64373,7 +64373,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 0,
+        "transfers_out": 1,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -64724,7 +64724,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 7,
+        "transfers_out": 8,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -64958,7 +64958,7 @@
       "selected_pct": 2.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 15,
+        "transfers_out": 19,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -65075,7 +65075,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 1,
-        "transfers_out": 11,
+        "transfers_out": 13,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -65192,7 +65192,7 @@
       "selected_pct": 3.0,
       "transfer_activity": {
         "transfers_in": 7,
-        "transfers_out": 24,
+        "transfers_out": 27,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -65309,7 +65309,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 21,
+        "transfers_out": 22,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -65425,8 +65425,8 @@
       "price": 4.6,
       "selected_pct": 6.0,
       "transfer_activity": {
-        "transfers_in": 29,
-        "transfers_out": 66,
+        "transfers_in": 39,
+        "transfers_out": 73,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -65493,7 +65493,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.2,
-        "category5": 0.2,
+        "category5": 0.3,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -65543,7 +65543,7 @@
       "selected_pct": 2.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 16,
+        "transfers_out": 19,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -65777,7 +65777,7 @@
       "selected_pct": 2.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 12,
+        "transfers_out": 16,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -66010,8 +66010,8 @@
       "price": 5.4,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 6,
-        "transfers_out": 9,
+        "transfers_in": 8,
+        "transfers_out": 13,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -66244,8 +66244,8 @@
       "price": 4.9,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 1,
-        "transfers_out": 5,
+        "transfers_in": 2,
+        "transfers_out": 7,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -66312,7 +66312,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -66479,7 +66479,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 1,
+        "transfers_out": 2,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -67063,8 +67063,8 @@
       "price": 5.0,
       "selected_pct": 7.0,
       "transfer_activity": {
-        "transfers_in": 43,
-        "transfers_out": 85,
+        "transfers_in": 48,
+        "transfers_out": 101,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -67131,7 +67131,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.2,
-        "category5": 0.5,
+        "category5": 0.2,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -67181,7 +67181,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 8,
+        "transfers_out": 9,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -67297,8 +67297,8 @@
       "price": 5.1,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 1,
-        "transfers_out": 76,
+        "transfers_in": 2,
+        "transfers_out": 84,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -67531,8 +67531,8 @@
       "price": 4.5,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 5,
-        "transfers_out": 17,
+        "transfers_in": 7,
+        "transfers_out": 18,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -67599,7 +67599,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.2,
+        "category5": 0.1,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -67648,8 +67648,8 @@
       "price": 6.0,
       "selected_pct": 5.0,
       "transfer_activity": {
-        "transfers_in": 2,
-        "transfers_out": 365,
+        "transfers_in": 3,
+        "transfers_out": 409,
         "selected_in_pct": 0.0,
         "selected_out_pct": 2.0
       },
@@ -67716,7 +67716,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -67766,7 +67766,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 1,
+        "transfers_out": 2,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -67882,8 +67882,8 @@
       "price": 4.9,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 157,
-        "transfers_out": 12,
+        "transfers_in": 192,
+        "transfers_out": 15,
         "selected_in_pct": 1.0,
         "selected_out_pct": 0.0
       },
@@ -68116,8 +68116,8 @@
       "price": 9.0,
       "selected_pct": 8.0,
       "transfer_activity": {
-        "transfers_in": 123,
-        "transfers_out": 109,
+        "transfers_in": 131,
+        "transfers_out": 124,
         "selected_in_pct": 1.0,
         "selected_out_pct": 1.0
       },
@@ -68183,7 +68183,7 @@
         "category1": 0.0,
         "category2": 0.0,
         "category3": 0.0,
-        "category4": 0.7,
+        "category4": 0.6,
         "category5": 0.3,
         "category6": 0.0,
         "category7": 0.0,
@@ -68234,7 +68234,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 2,
+        "transfers_out": 4,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -68702,7 +68702,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 16,
+        "transfers_out": 20,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -68819,7 +68819,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 22,
+        "transfers_out": 24,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -69053,7 +69053,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 2,
-        "transfers_out": 14,
+        "transfers_out": 16,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -69287,7 +69287,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 6,
-        "transfers_out": 11,
+        "transfers_out": 12,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -69354,7 +69354,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -69404,7 +69404,7 @@
       "selected_pct": 1.0,
       "transfer_activity": {
         "transfers_in": 0,
-        "transfers_out": 8,
+        "transfers_out": 10,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -69521,7 +69521,7 @@
       "selected_pct": 0.0,
       "transfer_activity": {
         "transfers_in": 4,
-        "transfers_out": 3,
+        "transfers_out": 4,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -69988,8 +69988,8 @@
       "price": 6.5,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 10,
-        "transfers_out": 4,
+        "transfers_in": 11,
+        "transfers_out": 5,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -70056,7 +70056,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -70105,8 +70105,8 @@
       "price": 6.9,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 2,
-        "transfers_out": 2,
+        "transfers_in": 3,
+        "transfers_out": 3,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -70173,7 +70173,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -70222,7 +70222,7 @@
       "price": 5.0,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 2,
+        "transfers_in": 3,
         "transfers_out": 4,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
@@ -70290,7 +70290,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.3,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -70690,8 +70690,8 @@
       "price": 3.8,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 12,
-        "transfers_out": 5,
+        "transfers_in": 13,
+        "transfers_out": 7,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -70758,7 +70758,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.1,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -71392,8 +71392,8 @@
       "price": 4.7,
       "selected_pct": 1.0,
       "transfer_activity": {
-        "transfers_in": 14,
-        "transfers_out": 25,
+        "transfers_in": 21,
+        "transfers_out": 29,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -71460,7 +71460,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.1,
-        "category5": 0.1,
+        "category5": 0.2,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
@@ -71509,8 +71509,8 @@
       "price": 5.5,
       "selected_pct": 0.0,
       "transfer_activity": {
-        "transfers_in": 1,
-        "transfers_out": 1,
+        "transfers_in": 2,
+        "transfers_out": 2,
         "selected_in_pct": 0.0,
         "selected_out_pct": 0.0
       },
@@ -71577,7 +71577,7 @@
         "category2": 0.0,
         "category3": 0.0,
         "category4": 0.0,
-        "category5": 0.6,
+        "category5": 0.0,
         "category6": 0.0,
         "category7": 0.0,
         "category8": 0.0,
